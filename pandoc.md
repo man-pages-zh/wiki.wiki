@@ -1,6 +1,6 @@
-+ 从html到markdown
+## 从html到markdown
 `pandoc -f html -t markdown source.html > target.html`
-+ 从markdown到groff
+## 从markdown到groff
 首先要写一个模板文件`template`：
 ```
 $if(has-tables)$
