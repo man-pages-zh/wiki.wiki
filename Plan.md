@@ -1,0 +1,1 @@
+先翻译[coreutils](https://github.com/man-pages-zh/coreutils-po)。
