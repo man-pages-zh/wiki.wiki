@@ -6,4 +6,6 @@
 [coreutils-po](https://github.com/man-pages-zh/coreutils-po)
 
 ### 排版算法（对应开发组）
-还没有完成排版的方案。
+会直接给 GNU groff 提交 patch
+
+[目前排版方案](https://github.com/man-pages-zh/wiki/issues/8)
