@@ -23,4 +23,7 @@ man 手册页作为类 UNIX 系统内置的信息参考手册，其重要性不�
 
 ## FAQ
 1. 我们的翻译能进入上游，进入各大发行版吗?
+
+* 进入发行版：是的。可以参考[Debian](https://tracker.debian.org/pkg/manpages-zh)、[Red Hat/Fedora](http://rpms.remirepo.net/rpmphp/zoom.php?rpm=man-pages-zh-CN)、[Arch Linux](https://www.archlinux.org/packages/community/any/man-pages-zh/)的软件包页面。
+* 进入上游：暂时有困难。需要进行进一步工作。
 2. 我更新好这个文档po，等以后英文版有更新，我是不是还得从头开始翻译 ？
